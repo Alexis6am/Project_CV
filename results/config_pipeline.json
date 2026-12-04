@@ -1,6 +1,6 @@
 {
   "lado": 512,
-  "iluminacion": "gamma adaptativa",
+  "iluminacion": "CLAHE clip 4",
   "ruido": "ninguno",
   "espacio_color": "HSV [0, 1]"
 }
