@@ -1,0 +1,6 @@
+{
+  "lado": 512,
+  "iluminacion": "gamma adaptativa",
+  "ruido": "ninguno",
+  "espacio_color": "HSV [0, 1]"
+}

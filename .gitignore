@@ -1,5 +1,14 @@
-/data/raw/*
-/data/processed/*
-/data/SKU-110K/*
-/notebooks/.ipynb_checkpoints/
+# Checkpoints de Jupyter en cualquier parte
+.ipynb_checkpoints/
+
+# Ignorar todo en /data por defecto
+/data/**
+
+# Excepciones: conservar solo estos dos archivos
+!/data/raw/
 !/data/raw/README.md
+!/data/anotaciones/
+!/data/anotaciones/cajas.csv
+
+# Figuras grandes generadas por el pipeline (se regeneran al ejecutar)
+/results/*.png
