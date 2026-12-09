@@ -3,6 +3,7 @@
 
 # Ignorar todo en /data por defecto
 /data/**
+/notebooks/iconics/**
 
 # Excepciones: conservar solo estos dos archivos
 !/data/raw/
