@@ -1,0 +1,7 @@
+﻿,"Línea base (KNN, k=60)",SVM (Michelle)
+F1 CV,0.7877,0.9017
+accuracy CV,0.8382,0.938
+accuracy val,0.8987,0.9241
+precisión val,0.9098,0.9234
+recall val,0.8957,0.9186
+F1 val,0.8834,0.9137

@@ -1,0 +1,7 @@
+﻿modelo,paso,elegido,F1 CV,desv.,combinaciones
+Naive Bayes (Josseline),0. por defecto,"guia, estandarización, todas las columnas",0.6123,0.0607,1
+Naive Bayes (Josseline),1. descriptores,todos (556 columnas),0.6186,0.0616,2
+Naive Bayes (Josseline),2. escalado,escala=escalado MinMax,0.6241,0.0637,3
+Naive Bayes (Josseline),3. entrada (selección o reducción),reduce=LDA,0.7149,0.0625,7
+Naive Bayes (Josseline),4. suavizado de varianzas,var_smoothing=0.1,0.8397,0.0788,12
+Naive Bayes (Josseline),5. probabilidades a priori,priors=None,0.8397,0.0788,2

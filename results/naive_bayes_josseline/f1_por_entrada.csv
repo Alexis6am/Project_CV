@@ -1,0 +1,8 @@
+﻿,F1 CV,desv.
+todas las columnas,0.4066,0.059
+PCA (10),0.422,0.0675
+SelectKBest k=200,0.428,0.0989
+SelectKBest k=100,0.5096,0.0691
+SelectKBest k=60,0.5835,0.0816
+SelectKBest k=20,0.6886,0.0582
+LDA,0.8397,0.0788

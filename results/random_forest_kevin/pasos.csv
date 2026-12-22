@@ -1,0 +1,8 @@
+﻿modelo,paso,elegido,F1 CV,desv.,combinaciones
+Random Forest (Kevin),0. por defecto,"guia, estandarización, todas las columnas",0.906,0.0797,1
+Random Forest (Kevin),1. descriptores,todos (556 columnas),0.9197,0.0567,2
+Random Forest (Kevin),2. escalado,escala=passthrough,0.9197,0.0567,3
+Random Forest (Kevin),3. entrada (selección o reducción),reduce=passthrough,0.9197,0.0567,7
+Random Forest (Kevin),4. árboles y profundidad,"max_depth=10, n_estimators=100",0.9256,0.0627,12
+Random Forest (Kevin),5. columnas por división y hojas,"max_features=sqrt, min_samples_leaf=1",0.9256,0.0627,9
+Random Forest (Kevin),6. peso de las clases,class_weight=None,0.9256,0.0627,3
